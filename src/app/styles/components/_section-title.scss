@@ -1,0 +1,64 @@
+@use '../abstracts' as *;
+
+.section-title {
+  display: grid;
+  gap: 14px;
+  max-width: 760px;
+  margin-bottom: 52px;
+}
+
+.section-title__eyebrow,
+.contact-copy__eyebrow,
+.pricing-card__eyebrow,
+.hero-copy__intro {
+  margin: 0 0 16px;
+  font-size: 14px;
+  line-height: 1.5;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.section-title h2,
+.contact-copy h2,
+.hero-copy h1 {
+  margin: 0;
+  font-family: $heading-font;
+  font-weight: 800;
+  letter-spacing: -0.05em;
+  text-transform: uppercase;
+}
+
+.section-title h2,
+.contact-copy h2 {
+  font-size: clamp(42px, 5vw, 64px);
+  line-height: 1;
+}
+
+.section-title__description,
+.hero-copy__description,
+.about-grid__story p,
+.project-card p,
+.contact-copy__description,
+.contact-copy__card p,
+.testimonial-card__quote {
+  font-size: 18px;
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+.section-title--invert,
+.section-title--invert h2 {
+  color: $paper;
+}
+
+.section-title--invert .section-title__description {
+  color: rgba(247, 245, 239, 0.76);
+}
+
+@include respond-mobile {
+  .section-title h2,
+  .contact-copy h2 {
+    font-size: clamp(32px, 10vw, 44px);
+  }
+}

@@ -1,0 +1,32 @@
+@use '../abstracts' as *;
+
+body {
+  color: $text-black;
+  font-family: $body-font;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.08;
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.8) 0, transparent 30%),
+    radial-gradient(circle at 80% 0, rgba(255, 255, 255, 0.35) 0, transparent 20%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cg fill='%23000000' fill-opacity='.22'%3E%3Ccircle cx='8' cy='8' r='1'/%3E%3Ccircle cx='56' cy='32' r='1'/%3E%3Ccircle cx='124' cy='88' r='1'/%3E%3Ccircle cx='160' cy='24' r='1'/%3E%3Ccircle cx='22' cy='120' r='1'/%3E%3Ccircle cx='92' cy='148' r='1'/%3E%3Ccircle cx='148' cy='164' r='1'/%3E%3C/g%3E%3C/svg%3E");
+  mix-blend-mode: multiply;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(26px);
+  transition:
+    opacity $transition-reveal,
+    transform $transition-reveal;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}

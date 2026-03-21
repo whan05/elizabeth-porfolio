@@ -1,0 +1,22 @@
+@use '../abstracts' as *;
+
+.marquee {
+  overflow: hidden;
+  border-block: 1px solid rgba(247, 245, 239, 0.12);
+  padding: 18px 0;
+}
+
+.marquee__track {
+  display: flex;
+  width: max-content;
+  gap: 28px;
+  animation: marqueeMove 28s linear infinite;
+}
+
+.marquee__track span {
+  font-family: $heading-font;
+  font-size: clamp(4rem, 8vw, 6.2rem);
+  line-height: 0.92;
+  color: transparent;
+  -webkit-text-stroke: 1.5px rgba(247, 245, 239, 0.58);
+}

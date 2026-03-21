@@ -1,0 +1,39 @@
+@use '../abstracts' as *;
+
+.testimonial-card {
+  position: relative;
+  padding: 32px;
+  background: rgba(247, 245, 239, 0.72);
+  border: 1px solid $border-gray;
+  border-radius: $radius-card;
+  box-shadow: $shadow-soft;
+}
+
+.testimonial-card::before {
+  content: '';
+  position: absolute;
+  top: -18px;
+  right: 26px;
+  width: 54px;
+  height: 54px;
+  border-right: 3px solid $ink;
+  border-bottom: 3px solid $ink;
+  border-radius: 0 0 20px 0;
+  transform: rotate(-28deg);
+}
+
+.testimonial-card__quote {
+  margin: 0 0 28px;
+}
+
+.testimonial-card__author {
+  display: grid;
+  gap: 6px;
+}
+
+.testimonial-card__author span {
+  font-size: 14px;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}

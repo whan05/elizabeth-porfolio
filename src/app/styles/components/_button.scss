@@ -1,0 +1,46 @@
+@use '../abstracts' as *;
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 24px;
+  border-radius: $radius-pill;
+  border: 1.5px solid transparent;
+  font-size: 15px;
+  line-height: 1;
+  font-weight: 600;
+  transition:
+    transform $transition-fast,
+    box-shadow $transition-fast,
+    background-color $transition-fast,
+    color $transition-fast,
+    border-color $transition-fast;
+}
+
+.button:hover,
+.button:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: $shadow-soft;
+}
+
+.button:focus-visible {
+  @include focus-ring;
+}
+
+.button--primary {
+  background: $yellow;
+  color: $text-black;
+}
+
+.button--dark {
+  background: $ink;
+  color: $text-white;
+}
+
+.button--outline-dark,
+.button--ghost {
+  border-color: currentColor;
+  background: transparent;
+}

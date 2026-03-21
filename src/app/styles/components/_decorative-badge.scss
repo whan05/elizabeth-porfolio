@@ -1,0 +1,18 @@
+@use '../abstracts' as *;
+
+.decorative-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border: 2px solid $ink;
+  border-radius: $radius-pill;
+  background: $paper;
+  font-size: 14px;
+  line-height: 1.5;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  box-shadow: 4px 4px 0 rgba(11, 11, 15, 0.12);
+}

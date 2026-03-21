@@ -1,0 +1,164 @@
+@use '../abstracts' as *;
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.project-card {
+  display: grid;
+  min-height: 340px;
+  border-radius: $radius-card;
+  overflow: hidden;
+  border: 1px solid $border-gray;
+  box-shadow: $shadow-soft;
+  transition:
+    transform $transition-fast,
+    box-shadow $transition-fast;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: $shadow-lift;
+}
+
+.project-card--yellow { background: $yellow; }
+.project-card--blue { background: $sky; }
+.project-card--pink { background: $pink; color: $paper; }
+.project-card--mint { background: $mint; }
+
+.project-card__mockup {
+  position: relative;
+  min-height: 220px;
+  padding: 22px;
+  overflow: hidden;
+}
+
+.project-card__mockup::before {
+  content: '';
+  position: absolute;
+  inset: auto auto 20px 20px;
+  width: 90px;
+  height: 90px;
+  border: 2px dashed rgba(11, 11, 15, 0.36);
+  border-radius: $radius-card;
+}
+
+.project-card__mockup--orbital::after,
+.project-card__mockup--frame::after,
+.project-card__mockup--wave::after,
+.project-card__mockup--stack::after {
+  content: '';
+  position: absolute;
+}
+
+.project-card__mockup--orbital::after {
+  top: 18px;
+  right: 12px;
+  width: 160px;
+  height: 160px;
+  border: 2px solid rgba(11, 11, 15, 0.8);
+  border-radius: 50%;
+}
+
+.project-card__mockup--frame::after {
+  inset: 18px 20px auto auto;
+  width: 130px;
+  height: 86px;
+  border: 2px solid rgba(11, 11, 15, 0.82);
+  border-radius: 22px;
+}
+
+.project-card__mockup--wave::after {
+  right: -10px;
+  bottom: 20px;
+  width: 180px;
+  height: 80px;
+  background:
+    radial-gradient(circle at 20% 50%, rgba(247, 245, 239, 0.7) 0 12px, transparent 13px),
+    linear-gradient(90deg, transparent, rgba(247, 245, 239, 0.75), transparent);
+  transform: rotate(-8deg);
+}
+
+.project-card__mockup--stack::after {
+  top: 30px;
+  right: 24px;
+  width: 120px;
+  height: 120px;
+  background:
+    linear-gradient($ink, $ink) 12px 12px / 92px 92px no-repeat,
+    linear-gradient(rgba(247, 245, 239, 0.48), rgba(247, 245, 239, 0.48)) 0 0 / 92px 92px no-repeat;
+}
+
+.project-card__screen {
+  position: absolute;
+  border: 2px solid rgba(11, 11, 15, 0.8);
+  border-radius: 22px;
+  background: rgba(247, 245, 239, 0.72);
+}
+
+.project-card__screen--primary {
+  left: 28px;
+  top: 34px;
+  width: 64%;
+  height: 130px;
+}
+
+.project-card__screen--secondary {
+  right: 26px;
+  bottom: 30px;
+  width: 42%;
+  height: 84px;
+  background: rgba(11, 11, 15, 0.12);
+}
+
+.project-card__sticker {
+  position: absolute;
+  top: 20px;
+  left: 18px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 62px;
+  min-height: 34px;
+  padding: 0 12px;
+  border: 2px solid rgba(11, 11, 15, 0.8);
+  border-radius: $radius-pill;
+  background: $paper;
+  font-weight: 800;
+}
+
+.project-card__body {
+  display: grid;
+  gap: 12px;
+  padding: 24px;
+}
+
+.project-card__meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 14px;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.project-card h3 {
+  margin: 0;
+  font-size: 1.55rem;
+  line-height: 1.05;
+}
+
+@include respond-tablet {
+  .project-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@include respond-mobile {
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+}
