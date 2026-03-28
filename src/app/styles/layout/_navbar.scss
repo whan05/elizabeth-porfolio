@@ -18,6 +18,10 @@
   transition: color $transition-fast;
 }
 
+.navbar--menu-open {
+  color: $text-white;
+}
+
 .navbar--light {
   color: $text-white;
 }
@@ -31,6 +35,38 @@
   font-size: 1.05rem;
   letter-spacing: 0.04em;
   text-transform: uppercase;
+}
+
+.navbar__toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 5px;
+  width: 52px;
+  height: 52px;
+  padding: 0;
+  border: 1px solid currentColor;
+  border-radius: $radius-pill;
+  background: transparent;
+  color: inherit;
+  transition:
+    background $transition-fast,
+    color $transition-fast,
+    border-color $transition-fast;
+}
+
+.navbar__toggle span {
+  display: block;
+  width: 18px;
+  height: 2px;
+  border-radius: 999px;
+  background: currentColor;
+  transition: transform $transition-fast, opacity $transition-fast;
+}
+
+.navbar__toggle:focus-visible {
+  @include focus-ring;
 }
 
 .navbar__nav {
@@ -70,16 +106,89 @@
   border-color: currentColor;
 }
 
-@include respond-mobile {
+@include respond-tablet {
   .navbar {
     width: 100vw;
+    padding: 16px 24px;
+    gap: 16px;
+  }
+
+  .navbar > * {
+    position: relative;
+    z-index: 2;
+  }
+
+  .navbar__toggle {
+    display: inline-flex;
+    margin-left: auto;
+  }
+
+  .navbar__cta {
+    display: none !important;
+  }
+
+  .navbar__nav {
+    position: fixed;
+    inset: 0;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    padding: 120px 32px 40px;
+    background: rgba(0, 0, 0, 0.82);
+    color: $text-white;
+    backdrop-filter: blur(18px);
+    z-index: 1;
+  }
+
+  .navbar__nav a {
+    font-family: $heading-font;
+    font-size: clamp(1.5rem, 3vw, 2.2rem);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .navbar--menu-open .navbar__nav {
+    display: flex;
+  }
+
+  .navbar--menu-open .navbar__toggle {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(255, 255, 255, 0.34);
+  }
+
+  .navbar--menu-open .navbar__toggle span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+
+  .navbar--menu-open .navbar__toggle span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .navbar--menu-open .navbar__toggle span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+}
+
+@include respond-mobile {
+  .navbar {
     min-height: 72px;
     padding: 14px 18px;
     gap: 14px;
   }
 
-  .navbar__nav,
-  .navbar__cta {
-    display: none;
+  .navbar__brand {
+    max-width: calc(100% - 68px);
+    font-size: 0.92rem;
+  }
+
+  .navbar__nav {
+    padding: 104px 24px 36px;
+    gap: 20px;
+  }
+
+  .navbar__nav a {
+    font-size: 1.3rem;
   }
 }
