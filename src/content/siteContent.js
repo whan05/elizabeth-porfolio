@@ -1,7 +1,7 @@
 export const navItems = [
   { label: 'About', href: '#about' },
   { label: 'Work', href: '#work' },
-  { label: 'Pricing', href: '#pricing' },
+  // { label: 'Pricing', href: '#pricing' },
   { label: 'Clients', href: '#clients' },
   { label: 'Contact', href: '#contact' },
 ]
@@ -10,7 +10,7 @@ export const sectionNavItems = [
   { id: 'hero', label: 'Hero' },
   { id: 'about', label: 'About' },
   { id: 'work', label: 'Work' },
-  { id: 'pricing', label: 'Pricing' },
+  // { id: 'pricing', label: 'Pricing' },
   { id: 'clients', label: 'Clients' },
   { id: 'contact', label: 'Contact' },
 ]
@@ -48,34 +48,34 @@ export const capabilities = [
 
 export const projects = [
   {
-    name: 'Nova Pulse',
-    category: 'Brand Campaign',
+    name: 'Electronic Engineering',
+    category: 'Brand Refreshment & Wordpress Implementation',
     year: '2026',
-    summary: 'A kinetic launch page for a culture-led wearable tech drop.',
+    summary: 'A corporate website with online store',
     accent: 'yellow',
     shape: 'orbital',
   },
   {
-    name: 'Muse Grid',
-    category: 'Portfolio Platform',
+    name: 'Diego Leiva Consultant',
+    category: 'Brand Design & Wordpress Implementation',
     year: '2025',
-    summary: 'Editorial portfolio system blending gallery layouts with commerce.',
+    summary: 'Real Estate and Financial Services',
     accent: 'blue',
     shape: 'frame',
   },
   {
-    name: 'Luma FM',
-    category: 'Experience Design',
+    name: 'PeakSynap',
+    category: 'UX / UI Design',
     year: '2025',
-    summary: 'An event microsite with modular tickets, schedules, and live visuals.',
+    summary: 'Wireframes Design for mobile app',
     accent: 'pink',
     shape: 'wave',
   },
   {
-    name: 'Tonic Haus',
-    category: 'Creative Direction',
-    year: '2024',
-    summary: 'A graphic-heavy digital system for a modern hospitality concept.',
+    name: 'Whanderley Fonseca´s portfolio',
+    category: 'Site Implementation',
+    year: '2026',
+    summary: 'Professional portfolio and personal branding',
     accent: 'mint',
     shape: 'stack',
   },
@@ -121,21 +121,17 @@ export const pricingPlans = [
 export const testimonial = {
   quote:
     'The site feels like an identity system, not just a page. Every section lands with confidence and still feels easy to use.',
-  author: 'Mina Ortega',
-  role: 'Founder, Parallel Goods',
+  author: 'Diego Leiva',
+  role: 'Founder, Leiva Consultant',
 }
 
 export const clientLogos = [
-  'NOVA',
-  'LAYER',
-  'ATLAS',
-  'KITE',
-  'FRAME',
-  'MOTION',
+  'EECR',
+  'PEAKSYNAP',
+  'LEIVA CONSULTANT',
+  'WHANDERLEY FONSECA',
 ]
 
 export const socialLinks = [
-  { label: 'Instagram', href: 'https://instagram.com' },
-  { label: 'Behance', href: 'https://behance.net' },
-  { label: 'LinkedIn', href: 'https://linkedin.com' },
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/elizabeth-corrales-salazar-88280b199/' },
 ]

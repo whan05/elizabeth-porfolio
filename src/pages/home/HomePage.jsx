@@ -11,7 +11,7 @@ function HomePage() {
       <HeroSection />
       <AboutSection />
       <PortfolioSection />
-      <PricingSection />
+      {/* <PricingSection /> */}
       <TestimonialsSection />
       <ContactSection />
     </>

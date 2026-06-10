@@ -13,8 +13,8 @@ function ContactSection() {
             Open for launches, redesigns, and graphic-heavy one-page experiences.
           </p>
           <div className="contact-copy__card">
-            <DecorativeBadge>Open for Q2 bookings</DecorativeBadge>
-            <a href="mailto:hello@elstudio.com">hello@elstudio.com</a>
+            <DecorativeBadge>Open for bookings</DecorativeBadge>
+            <a href="mailto:corraleselizabeth854@gmail.com">corraleselizabeth854@gmail.com</a>
             <p>Fast-moving projects, collaborative teams, and ambitious founders welcome.</p>
           </div>
           <div className="contact-copy__links">
@@ -25,9 +25,9 @@ function ContactSection() {
             ))}
           </div>
         </div>
-        <div className="contact-form-wrap reveal">
+        {/* <div className="contact-form-wrap reveal">
           <ContactForm />
-        </div>
+        </div> */}
       </div>
     </footer>
   )

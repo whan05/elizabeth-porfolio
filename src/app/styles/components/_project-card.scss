@@ -16,17 +16,31 @@
   transition:
     transform $transition-fast,
     box-shadow $transition-fast;
+  height: 100px;
 }
+
 
 .project-card:hover {
   transform: translateY(-6px);
   box-shadow: $shadow-lift;
 }
 
-.project-card--yellow { background: $yellow; }
-.project-card--blue { background: $sky; }
-.project-card--pink { background: $pink; color: $paper; }
-.project-card--mint { background: $mint; }
+.project-card--yellow {
+  background: $yellow;
+}
+
+.project-card--blue {
+  background: $sky;
+}
+
+.project-card--pink {
+  background: $pink;
+  color: $paper;
+}
+
+.project-card--mint {
+  background: $mint;
+}
 
 .project-card__mockup {
   position: relative;
@@ -127,6 +141,7 @@
   border-radius: $radius-pill;
   background: $paper;
   font-weight: 800;
+  color: #000000;
 }
 
 .project-card__body {
@@ -155,10 +170,36 @@
   .project-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+
+  .project-card {
+    display: grid;
+    min-height: 340px;
+    border-radius: $radius-card;
+    overflow: hidden;
+    border: 1px solid $border-gray;
+    box-shadow: $shadow-soft;
+    transition:
+      transform $transition-fast,
+      box-shadow $transition-fast;
+    height: 100%;
+  }
 }
 
 @include respond-mobile {
   .project-grid {
     grid-template-columns: 1fr;
+  }
+
+  .project-card {
+    display: grid;
+    min-height: 340px;
+    border-radius: $radius-card;
+    overflow: hidden;
+    border: 1px solid $border-gray;
+    box-shadow: $shadow-soft;
+    transition:
+      transform $transition-fast,
+      box-shadow $transition-fast;
+    height: 100%;
   }
 }

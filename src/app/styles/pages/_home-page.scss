@@ -148,6 +148,7 @@
 .about-grid__details {
   display: grid;
   gap: 30px;
+  margin-top: -60px;
 }
 
 .about-grid__facts {
@@ -235,7 +236,7 @@
 .contact-copy__card {
   display: grid;
   gap: 16px;
-  max-width: 420px;
+  max-width: 480px;
   margin-top: 34px;
   padding: 22px;
   border: 1px solid rgba(255, 255, 255, 0.12);
@@ -298,6 +299,12 @@
   .logo-strip {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
+
+  .about-grid__details {
+    display: grid;
+    gap: 30px;
+    margin-top: 0;
+  }
 }
 
 @include respond-mobile {
@@ -320,5 +327,11 @@
 
   .logo-strip {
     grid-template-columns: 1fr;
+  }
+
+  .about-grid__details {
+    display: grid;
+    gap: 30px;
+    margin-top: 0;
   }
 }
